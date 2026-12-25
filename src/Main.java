@@ -71,7 +71,23 @@ public class Main {
     int bottlesInMonth = bottlesInDay * daysInMonth;
     IO.println("За 1 месяц машина произвела " + bottlesInMonth + " штук бутылок");
 
-    IO.println("Задача 5");
+        IO.println("Задача 5");
+
+        int totalCans = 120;
+        int whitePerClass = 2;
+        int brownPerClass = 4;
+
+        int totalPerClass = whitePerClass + brownPerClass;
+        int totalClasses = totalCans / totalPerClass;
+
+        int totalWhite = totalClasses * whitePerClass;
+        int totalBrown = totalClasses * brownPerClass;
+
+        IO.println("В школе, где " + totalClasses + " классов, нужно " + totalWhite +
+                " банок белой краски и " + totalBrown + " банок коричневой краски");
+
+
+        IO.println("Задача 6");
 
         int bananasWeight = 5 * 80;
         int milkWeight = (200 / 100) * 105;
@@ -82,5 +98,10 @@ public class Main {
 
         IO.println("Вес спортзавтрака в граммах: " + totalWeightGrams + " г");
         IO.println("Вес спортзавтрака в килограммах: " + totalWeightKg + " кг");
-        }
+
+        IO.println("Задача 7");
+
+
+
+    }
     }
