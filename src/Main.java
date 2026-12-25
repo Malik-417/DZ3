@@ -16,7 +16,6 @@ public class Main {
     double fractionalDouble = 3.14;
     IO.println("Значение переменной fractionalDouble с типом double равно"+fractionalDouble);
 
-
     IO.println("Задача 2");
 
     float a = 27.12F;
@@ -78,12 +77,10 @@ public class Main {
         int milkWeight = (200 / 100) * 105;
         int iceCreamWeight = 2 * 100;
         int eggsWeight = 4 * 70;
-
         int totalWeightGrams = bananasWeight + milkWeight + iceCreamWeight + eggsWeight;
         double totalWeightKg = totalWeightGrams / 1000.0;
 
         IO.println("Вес спортзавтрака в граммах: " + totalWeightGrams + " г");
         IO.println("Вес спортзавтрака в килограммах: " + totalWeightKg + " кг");
-
         }
     }
